@@ -5,6 +5,8 @@
 
 
 
+Classificação:
+![classificacao-livre-logo-1](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/a64865e4-88d9-48c1-99a1-c66e2658fcc3)
 
 
 
@@ -12,7 +14,8 @@
  ### Para a criação do nosso jogo, será utilizado a iluminação Direction light para dar a sensação temporal do jogo relacionado com as três cenas de manha, noite e por do sol com a respectiva coloração amarelo, azul e roxo/rosa. 
 
 
-
+# paleta:
+# O jogo seguirá uma paleta mais clara em tons mais pasteis.
 
 # Game Objects:
 
