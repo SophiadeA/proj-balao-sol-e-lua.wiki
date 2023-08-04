@@ -30,3 +30,9 @@
 
 ## Plano de fundo-
 O plano irá contar a historia da musica o sol e a lua, com parte da musica em um objeto no fundo.
+
+# Referencias de jogabilidade:
+
+![OIP](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/130245ca-5e52-4032-896e-1376940fa6a8)
+![OIP-_1_](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/df94cbb2-9f2a-4d4d-bceb-cfa34d9b8b2b)
+![OIP-_2_](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/4037ce27-beda-4023-9dcd-e23975c26b6e)
