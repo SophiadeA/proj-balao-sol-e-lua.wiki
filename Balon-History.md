@@ -11,7 +11,7 @@
 
 
 # paleta:
-# O jogo seguirá uma paleta mais clara em tons mais pasteis.
+ ### O jogo seguirá uma paleta mais clara em tons mais pasteis.
 
 # Game Objects:
 
