@@ -2,11 +2,6 @@
 
 ###  O balão se movera com uma Constant force pelo mapa que vai o empurrar pelo mapa, com objetivo passar dos Game Objects, obstáculos, com o fundo e instrumental de sol a lua como se de fundo houvesse uma história sendo contada.
 ### As fases irão passar por cada parte da letra com no início o sol pedindo a lua em casamento, e a lua recusando e no fim eles casados, com sistema de cores de fundo para representar o céu quando só houver o sol será dia e lua a noite, a cena final será a tarde.
-
-
-
-# Classificação:
-
 ![ClassInd_L_68](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/678787e6-7aee-455a-b341-4593f7f6f1db)
 
 
