@@ -3,7 +3,7 @@
 
 
 ### Dupla: Sophia de Andrade Machado
-          ###  Lyuwan Galdino da Silva
+###  Lyuwan Galdino da Silva
 
 
 
