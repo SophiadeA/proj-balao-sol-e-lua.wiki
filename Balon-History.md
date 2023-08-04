@@ -5,8 +5,9 @@
 
 
 
-Classificação:
-![classificacao-livre-logo-1](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/a64865e4-88d9-48c1-99a1-c66e2658fcc3)
+# Classificação:
+
+![ClassInd_L_68](https://github.com/SophiadeA/proj-balao-sol-e-lua/assets/101647284/678787e6-7aee-455a-b341-4593f7f6f1db)
 
 
 
