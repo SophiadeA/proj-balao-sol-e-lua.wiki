@@ -5,8 +5,7 @@
 
 
 
-
-#  Dupla: Sophia de Andrade Machado
+#   Dupla: Sophia de Andrade Machado
 #   Lyuwan Galdino da Silva
 
 
