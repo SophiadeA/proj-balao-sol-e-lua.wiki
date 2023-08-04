@@ -18,7 +18,7 @@
 
 
 ## Jogador- 
-### será utilizado o balão para a representação do jogador.
+### será utilizado o balão para a representação do jogador, não haverá o fator gravidade para facilitação do desenvolvimento.
 
 
 
