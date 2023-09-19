@@ -1,0 +1,1 @@
+##  No mobile do jogo foi feito uma wiki do jogo, contendo as informações do jogo e a musica escolhida. Assim a partir do método onClick nos buttons o usuario pode mudar de pagina e acessar a musica no youtube.
